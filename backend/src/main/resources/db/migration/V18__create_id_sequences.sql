@@ -1,0 +1,16 @@
+-- Flyway migration: create DB sequences used by IdProvider
+-- Generated: 2026-05-04
+
+CREATE SEQUENCE IF NOT EXISTS simulation_session_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS simulation_actuator_state_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS simulation_climate_event_state_seq START 1 INCREMENT 1 MINVALUE 1;
+
+CREATE SEQUENCE IF NOT EXISTS user_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS crop_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS planting_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS greenhouse_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS greenhouse_sensor_seq START 1 INCREMENT 1 MINVALUE 1;
+CREATE SEQUENCE IF NOT EXISTS greenhouse_actuator_seq START 1 INCREMENT 1 MINVALUE 1;
+
+-- Optionally set ownership if desired (uncomment and adjust):
+-- ALTER SEQUENCE simulation_session_seq OWNED BY some_table.id;
