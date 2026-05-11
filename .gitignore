@@ -20,3 +20,4 @@ backend/target/
 *.ear
 *.iml
 .gradle/
+backend/
